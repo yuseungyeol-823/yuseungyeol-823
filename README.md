@@ -16,8 +16,8 @@ Java · Spring / React 프런트엔드 / IoT / 머신러닝
 | 프로젝트 | 설명 · 담당 작업 |
 | :--- | :--- |
 | **[뉴스돋보기](https://github.com/traithon-minkahang/traithon-be)** <sub>Private</sub> | 클릭베이트 근거 판단 학습 서비스<br>학생 신고·검토자 정정 및 재공개, AI 문장 분류 연동 |
-| **[Toki](https://github.com/likelion-1team/BE)** | 팀 대화 분석·피드백 서비스 · Spring Boot 백엔드<br>업로드·분석 상태·피드백 조회와 공유 API 구현 |
-| **[이음](https://github.com/ieum-yongin/BE)** | 팀 프로젝트 · Python 백엔드와 AI 구성 |
+| **[Toki](https://github.com/likelion-1team/BE)** | AI 대화 분석과 ERP 연계 기반 팀 업무 피드백 서비스 · Spring Boot 백엔드<br>업로드·분석 상태·피드백 조회와 공유 API 구현 |
+| **[이음](https://github.com/ieum-yongin/BE)** | 용인시 버스 정류소 이용 변화·위험도 분석 서비스<br>이용 급변 알림과 노선 중단 영향 시뮬레이션 제공 |
 | **[담백 MD](https://github.com/yuseungyeol-823/dambak-md)** | SwiftUI 기반 macOS 로컬 Markdown 읽기 앱<br>목차·본문 검색·최근 문서·파일 변경 감시 구현<br>[macOS 앱 다운로드](https://github.com/yuseungyeol-823/dambak-md/releases/latest) |
 | **[YeoBi · 모임 가계부](https://github.com/y-jh107/AdvICE-Team1)** | 2025 · React·Vite 프런트엔드<br>캘린더·환율 그래프 화면 및 API 연동 수정<br>영수증 조회, 마이페이지·그룹 UI 개선 |
 | **[마디](https://github.com/14thLikeLion5TeamHackathon/BE)** | 시술 후 회복 관리 서비스 · 팀 해커톤<br>날씨·환경 지표 API, OpenWeatherMap 연동<br>Google Calendar 연동, 토큰 갱신과 예외 처리 |
