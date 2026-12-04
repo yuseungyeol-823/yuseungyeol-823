@@ -15,11 +15,10 @@ Java · Spring / React 프런트엔드 / IoT / 머신러닝
 
 | 프로젝트 | 설명 · 담당 작업 |
 | :--- | :--- |
-| **[뉴스돋보기](https://github.com/traithon-minkahang/traithon-be)** <sub>Private</sub> | 클릭베이트 근거 판단 학습 서비스<br>학생 신고·검토자 정정 및 재공개, AI 문장 분류 연동<br>[프런트엔드](https://github.com/traithon-minkahang/traithon-fe) · [AI](https://github.com/traithon-minkahang/ai) |
-| **[Toki](https://github.com/likelion-1team/BE)** | 팀 대화 분석·피드백 서비스 · Spring Boot 백엔드<br>업로드·분석 상태·피드백 조회와 공유 API 구현<br>[프런트엔드](https://github.com/likelion-1team/FE) |
-| **[이음](https://github.com/ieum-yongin/BE)** | 팀 프로젝트 · Python 백엔드와 AI 구성<br>[프런트엔드](https://github.com/ieum-yongin/FE) · [AI](https://github.com/ieum-yongin/AI) |
+| **[뉴스돋보기](https://github.com/traithon-minkahang/traithon-be)** <sub>Private</sub> | 클릭베이트 근거 판단 학습 서비스<br>학생 신고·검토자 정정 및 재공개, AI 문장 분류 연동 |
+| **[Toki](https://github.com/likelion-1team/BE)** | 팀 대화 분석·피드백 서비스 · Spring Boot 백엔드<br>업로드·분석 상태·피드백 조회와 공유 API 구현 |
+| **[이음](https://github.com/ieum-yongin/BE)** | 팀 프로젝트 · Python 백엔드와 AI 구성 |
 | **[담백 MD](https://github.com/yuseungyeol-823/dambak-md)** | SwiftUI 기반 macOS 로컬 Markdown 읽기 앱<br>목차·본문 검색·최근 문서·파일 변경 감시 구현<br>[macOS 앱 다운로드](https://github.com/yuseungyeol-823/dambak-md/releases/latest) |
-| **[로또 번호 추천 웹](https://github.com/yuseungyeol-823/AIwebsite_LottoPredict)** | Django 기반 팀 프로젝트<br>과거 당첨 번호 데이터와 AI 모델 API를 활용한 번호 추천<br>웹 화면에서 추천 결과 제공 |
 | **[YeoBi · 모임 가계부](https://github.com/y-jh107/AdvICE-Team1)** | 2025 · React·Vite 프런트엔드<br>캘린더·환율 그래프 화면 및 API 연동 수정<br>영수증 조회, 마이페이지·그룹 UI 개선 |
 | **[마디](https://github.com/14thLikeLion5TeamHackathon/BE)** | 시술 후 회복 관리 서비스 · 팀 해커톤<br>날씨·환경 지표 API, OpenWeatherMap 연동<br>Google Calendar 연동, 토큰 갱신과 예외 처리 |
 | **[AetherSpace](https://github.com/yuseungyeol-823/iot-web-dashboard)** | IoT 좌석 점유·자동 반납 관제 대시보드<br>React·Spring Boot 기반 SSE 상태 동기화<br>카메라 스트리밍과 센서 연결 끊김 처리 |
